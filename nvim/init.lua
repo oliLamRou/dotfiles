@@ -48,6 +48,14 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   end,
 })
 
+--Package
+vim.pack.add({"https://github.com/stevearc/conform.nvim.git",
+"https://github.com/stevearc/oil.nvim.git",
+"https://github.com/catppuccin/nvim",
+"https://github.com/echasnovski/mini.nvim",
+"https://github.com/nvim-treesitter/nvim-treesitter"
+})
+
 -- Mini Pick Search
 require("mini.pick").setup()
 vim.keymap.set("n", "<leader>ff", "<cmd>Pick files<cr>", { desc = "Find files" })
