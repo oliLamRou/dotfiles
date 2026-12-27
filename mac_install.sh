@@ -9,8 +9,8 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting ~/.zsh/zsh-syntax
 brew install tree-sitter-cli
 
 #SymLink
-ln -sf $HOME/dotfiles/zshrc $HOME/.zshrc 
-ln -sf $HOME/dotfiles/nvim/init.lua $HOME/.config/nvim/init.lua
+ln -sf $HOME/Developer/dotfiles/zshrc $HOME/.zshrc 
+ln -sf $HOME/Developer/dotfiles/nvim/init.lua $HOME/.config/nvim/init.lua
 
 # Python Formatter
 brew install black
