@@ -33,8 +33,10 @@ vim.keymap.set("n", "<A-Up>", ":m .-2<CR>==", { desc = "Move line up" })
 vim.keymap.set("n", "<S-L>", ":bn<CR>", { desc = "Next buffer" })
 vim.keymap.set("n", "<S-H>", ":bp<CR>", { desc = "Previous buffer" })
 vim.keymap.set("n", "<leader>bd", ":bp | bd #<CR>", { desc = "Delete buffer, keep window" })
+vim.keymap.set("n", "<leader>ba", ":%bd|e#|bd#<CR>", { desc = "Close all other buffers" })
 
--- Windows Navigation
+-- Windows
+vim.keymap.set("n", "<leader>ww", ":bo vnew<CR>")
 vim.keymap.set("n", "<C-h>", "<C-w>h")
 vim.keymap.set("n", "<C-j>", "<C-w>j")
 vim.keymap.set("n", "<C-k>", "<C-w>k")
