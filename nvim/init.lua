@@ -1,5 +1,6 @@
 vim.g.mapleader = " "
 
+vim.opt.signcolumn = "yes"
 vim.opt.completeopt = { "menu", "menuone", "noselect" }
 vim.opt.number = true
 vim.opt.relativenumber = true
