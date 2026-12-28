@@ -98,20 +98,25 @@ require("conform").setup({
     python = { "black" },
     lua = { "stylua" },
     c = { "clang-format" },
+    go = { "goimports", "gofmt" }
+  },
+  format_on_save = {
+    timeout_ms = 500,
+    lsp_format = "fallback",
   },
 })
 
--- Async format on save
-vim.api.nvim_create_autocmd("BufWritePre", {
-  pattern = { "*" },
-  callback = function()
-    local timeout = 5000
-    local file = vim.fn.expand("%:p")
-    vim.fn.jobstart({ "black", "--quiet", file }, {
-      on_exit = function()
-        -- Reload buffer after formatting
-        vim.cmd("checktime")
-      end,
-    })
-  end,
+vim.lsp.enable('gopls')
+
+vim.lsp.config('gopls', {
+  settings = {
+    gopls = {
+      analyses = {
+        unusedparams = true,
+        shadow = true,
+      },
+      staticcheck = true,
+      semanticTokens = true,
+    },
+  },
 })
