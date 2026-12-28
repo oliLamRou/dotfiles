@@ -55,7 +55,8 @@ vim.pack.add({"https://github.com/stevearc/conform.nvim.git",
 "https://github.com/stevearc/oil.nvim.git",
 "https://github.com/catppuccin/nvim",
 "https://github.com/echasnovski/mini.nvim",
-"https://github.com/nvim-treesitter/nvim-treesitter"
+"https://github.com/nvim-treesitter/nvim-treesitter",
+"https://github.com/neovim/nvim-lspconfig",
 })
 
 -- Mini Pick Search
