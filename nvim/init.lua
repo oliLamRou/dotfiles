@@ -47,7 +47,7 @@ vim.keymap.set("n", "<C-l>", "<C-w>l")
 vim.opt.clipboard = "unnamedplus"
 vim.api.nvim_create_autocmd("TextYankPost", {
   callback = function()
-    vim.hl.on_yank({ higroup = "IncSearch", timeout = 500 })
+    vim.hl.hl_op({ higroup = "IncSearch", timeout = 500 })
   end,
 })
 
@@ -108,8 +108,7 @@ require("conform").setup({
   },
 })
 
-vim.lsp.enable('gopls')
-
+-- Configure Go gopls
 vim.lsp.config('gopls', {
   settings = {
     gopls = {
@@ -122,3 +121,18 @@ vim.lsp.config('gopls', {
     },
   },
 })
+vim.lsp.enable('gopls')
+-- Python 
+vim.lsp.config("pyright", {
+  settings = {
+    python = {
+      analysis = {
+        typeCheckingMode = "basic", -- "off", "basic", "standard", or "strict"
+        autoSearchPaths = true,
+        useLibraryCodeForTypes = true,
+        diagnosticMode = "openFilesOnly",
+      },
+    },
+  },
+})
+vim.lsp.enable("pyright")
