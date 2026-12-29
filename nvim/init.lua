@@ -98,8 +98,6 @@ vim.api.nvim_create_autocmd('FileType', {
 require("conform").setup({
   formatters_by_ft = {
     python = { "black" },
-    lua = { "stylua" },
-    c = { "clang-format" },
     go = { "goimports", "gofmt" }
   },
   format_on_save = {
